@@ -2,8 +2,6 @@
 
 ![Lines of Code: 2464 · Lines of Comments: 154 · Repo Size: 7.1 MiB · Release Downloads: no assets](repo-metrics.svg)
 
-<sub>Snapshot: 2026-12-01 · Source lines counted with cloc, excluding common dependency and build directories. Downloads count GitHub release assets.</sub>
-
 An English-language arcade shooter built with Python and Pygame. Defend Tokyo-3
 against enemy waves and Angels. The original Evangelion artwork, NERV logo,
 pixel font, music and sound effects are retained.
