@@ -1,7 +1,5 @@
 # Nerv : Crisis
 
-![Lines of Code: 2464 · Lines of Comments: 154 · Repo Size: 7.1 MiB · Release Downloads: no assets](repo-metrics.svg)
-
 An English-language arcade shooter built with Python and Pygame. Defend Tokyo-3
 against enemy waves and Angels. The original Evangelion artwork, NERV logo,
 pixel font, music and sound effects are retained.
