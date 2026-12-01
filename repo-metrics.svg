@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="551" height="56" viewBox="0 0 551 56" role="img">
+  <title>Coding Time: not tracked, Lines of Code: 2464, Lines of Comments: 154, Repo Size: 7.1 MiB, Views: GitHub Traffic, Release Downloads: no assets</title>
+  <g font-family="Verdana, DejaVu Sans, sans-serif" font-size="11" fill="#fff" text-anchor="middle">
+    <rect x="0" y="0" width="190" height="24" rx="4" fill="#616773"/>
+    <path d="M4 0H95V24H4Q0 24 0 20V4Q0 0 4 0Z" fill="#444a53"/>
+    <text x="47.5" y="16">Coding Time</text>
+    <text x="142.5" y="16">not tracked</text>
+    <rect x="198" y="0" width="155" height="24" rx="4" fill="#176ba0"/>
+    <path d="M202 0H307V24H202Q198 24 198 20V4Q198 0 202 0Z" fill="#444a53"/>
+    <text x="252.5" y="16">Lines of Code</text>
+    <text x="330" y="16">2464</text>
+    <rect x="361" y="0" width="176" height="24" rx="4" fill="#176ba0"/>
+    <path d="M365 0H498V24H365Q361 24 361 20V4Q361 0 365 0Z" fill="#444a53"/>
+    <text x="429.5" y="16">Lines of Comments</text>
+    <text x="517.5" y="16">154</text>
+    <rect x="0" y="32" width="148" height="24" rx="4" fill="#176ba0"/>
+    <path d="M4 32H81V56H4Q0 56 0 52V36Q0 32 4 32Z" fill="#444a53"/>
+    <text x="40.5" y="48">Repo Size</text>
+    <text x="114.5" y="48">7.1 MiB</text>
+    <rect x="156" y="32" width="169" height="24" rx="4" fill="#616773"/>
+    <path d="M160 32H209V56H160Q156 56 156 52V36Q156 32 160 32Z" fill="#444a53"/>
+    <text x="182.5" y="48">Views</text>
+    <text x="267" y="48">GitHub Traffic</text>
+    <rect x="333" y="32" width="218" height="24" rx="4" fill="#616773"/>
+    <path d="M337 32H470V56H337Q333 56 333 52V36Q333 32 337 32Z" fill="#444a53"/>
+    <text x="401.5" y="48">Release Downloads</text>
+    <text x="510.5" y="48">no assets</text>
+  </g>
+</svg>
